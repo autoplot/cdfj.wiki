@@ -5,3 +5,6 @@ Here is a set of features the set of CDF files used for testing should cover:
 4. compression types
 5. V3 vs V2 files
 6. opening file for append vs opening for read-only access.
+
+See also:
+* https://github.com/autoplot/cdfj/issues/20, where compression was added to CDFJ.
